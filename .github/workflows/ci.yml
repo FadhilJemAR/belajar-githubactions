@@ -1,0 +1,23 @@
+name: Node.js CI Test
+
+on:
+  push:
+    branches: [ "master" ] # Jalan tiap kali kamu push ke master
+  pull_request:
+    branches: [ "master" ]
+
+jobs:
+  jalanin-tes:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Ambil Kode dari Repo
+      uses: actions/checkout@v4
+
+    - name: Install Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: 20
+
+    - name: Jalankan Testing
+      run: npm test
