@@ -3,7 +3,7 @@ const tambah = (a,b)=>{
     return a+b
 }
 
-if(tambah(6,3) === 5){
+if(tambah(6,3) === 7){
     console.log("Test berhasil");
     process.exit(0);
 }else{
